@@ -20,7 +20,7 @@ La aplicación está disponible en [App Store](https://apps.apple.com/ec/app/sco
 
 ## Guía de uso y versiones
 
-`guia.html` documenta atenciones, evolución, pendientes, reevaluaciones, Share, exportación y búsqueda. Usa capturas de demostración; no recibe datos del paciente ni consultas clínicas. La página documenta la versión preparada 1.5.1+19 y distingue su disponibilidad de la versión de tienda. Antes de publicar una nueva versión, revisar la ficha de tienda y actualizar los avisos visibles del inicio y la guía. No activar `app-version.json` solo porque exista una compilación local.
+`guia.html` documenta atenciones, evolución, pendientes, reevaluaciones, Share, exportación, búsqueda y respaldos cifrados. Usa capturas de demostración; no recibe datos del paciente ni consultas clínicas. La página documenta la versión preparada 1.5.2+20 y distingue su disponibilidad de la versión de tienda. Antes de publicar una nueva versión, revisar la ficha de tienda y actualizar los avisos visibles del inicio y la guía. No activar `app-version.json` solo porque exista una compilación local.
 
 ## Validación
 

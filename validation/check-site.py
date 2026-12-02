@@ -33,11 +33,11 @@ for name, page in pages.items():
         assert 'alt' in img, f'{name}: missing alt'
         if 'assets/guide/' in img.get('src', ''):
             assert int(img['width']) > 0 and int(img['height']) > 0
-assert {'atenciones','evolucion','pendientes','reevaluaciones','compartir','exportar','buscar'} <= pages['guia.html'].ids
+assert {'atenciones','evolucion','pendientes','reevaluaciones','compartir','exportar','buscar','respaldos'} <= pages['guia.html'].ids
 manifest = json.loads((ROOT/'app-version.json').read_text())
 assert manifest == {'schemaVersion':1,'ios':{'enabled':False,'version':'1.5.0','build':'16'},'android':{'enabled':False,'version':'1.5.0','build':'16'}}
 urls = [e.text for e in ET.parse(ROOT/'sitemap.xml').iter() if e.tag.endswith('loc')]
 assert 'https://leoalvtor.github.io/score-mama-web/guia.html' in urls
 size = sum(p.stat().st_size for p in (ROOT/'assets/guide').glob('*.webp'))
 assert size < 2_000_000, f'guide images too large: {size}'
-print(f'PASS: {len(pages)} pages, {count} references, 7 procedures; guide images {size:,} bytes; manifest unchanged.')
+print(f'PASS: {len(pages)} pages, {count} references, 8 procedures; guide images {size:,} bytes; manifest unchanged.')
